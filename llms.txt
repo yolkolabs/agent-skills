@@ -61,3 +61,7 @@
 - Redeem only through the collection's Redeemer (SDK redeem / safeTransferFrom to it). A plain burn or transferFrom leaves the backing to the creator.
 - Contract sets (stacks): contracts are not upgradeable, so a fix ships as a new set (DropController, Redeemer, minter) and older sets keep working. A collection's set is `controller()` on the collection; /config lists the sets. Always use the collection's own Redeemer and minter. One claim covers collections of one set.
 - Stock that cannot be delivered is booked as claimable to the same address; funds are not locked.
+
+## Source
+- Contracts (Base mainnet v1, not audited; build and compare the deployed bytecode): https://github.com/yolkolabs/contracts
+- This file and the agent skill, as released: https://github.com/yolkolabs/agent-skills
